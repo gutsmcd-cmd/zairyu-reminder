@@ -1,0 +1,39 @@
+{
+ "name": "Residence Reminder",
+ "short_name": "Residence",
+ "description": "Residence-card date countdown on this device — free, no ads, no login, offline.",
+ "start_url": "/residence-reminder/",
+ "display": "standalone",
+ "background_color": "#F4F7FC",
+ "theme_color": "#1D4ED8",
+ "lang": "en",
+ "scope": "/residence-reminder/",
+ "id": "/residence-reminder/",
+ "orientation": "portrait",
+ "icons": [
+  {
+   "src": "/residence-reminder/icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "/residence-reminder/icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "/residence-reminder/icons/icon-maskable-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "maskable"
+  },
+  {
+   "src": "/residence-reminder/icons/icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
